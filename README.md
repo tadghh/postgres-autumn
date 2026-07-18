@@ -1,4 +1,4 @@
-# Quota-based billing on Postgres — podman + pgpool-II + Rust
+# Quota-based billing on Postgres 18 - FOR UPDATE Benchmark
 
 for [autum](https://x.com/ay_ushr/status/2078144452963504564) - psql is all you need
 
